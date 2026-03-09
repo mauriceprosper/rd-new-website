@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Services – Royal Dainties Decorations</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <a href="index.html" class="nav-logo">Royal Dainties <span>Decorations</span></a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html" class="active">Services</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <h1>Our Services</h1>
+    <p>Creating unforgettable moments through design, planning, and passion across Lagos, Abuja, and Port Harcourt.</p>
+  </div>
+
+  <!-- SERVICES DETAIL -->
+  <section class="section">
+    <h2 class="section-title" style="text-align:left; margin-bottom:0.4rem;">What We Offer</h2>
+    <div class="underline-bar" style="margin-bottom:1rem;"></div>
+    <p class="offer-intro">At <strong>Royal Dainties Decorations</strong>, we specialize in full-service event decoration and planning for all occasions. Whether you're popping the question, saying "I do," celebrating a birthday, or organizing a corporate gala — we've got you covered.</p>
+
+    <div class="service-detail-card">
+      <h3>🎉 Birthday Decorations</h3>
+      <p>Celebrate life's special milestones with our vibrant and stylish birthday decoration packages. Whether it's a chic adult party or a fun-themed celebration for kids, Royal Dainties Decorations creates the perfect ambiance with balloons, props, dessert stands, custom signage, and more. We handle the setup so you can focus on making memories.</p>
+      <div class="price-tag">Price Range: ₦250,000 – ₦1,500,000</div>
+    </div>
+
+    <div class="service-detail-card">
+      <h3>💍 Proposal Setups</h3>
+      <p>Make your "Will you marry me?" moment absolutely unforgettable. Our romantic proposal decoration packages include candle-lit setups, floral backdrops, custom signs, fairy lights, and location styling — from rooftops and gardens to beaches and private rooms. We help you plan the perfect surprise that your partner will talk about forever.</p>
+      <div class="price-tag">Price Range: ₦150,000 – ₦700,000</div>
+    </div>
+
+    <div class="service-detail-card">
+      <h3>💒 Wedding Decorations</h3>
+      <p>Your dream wedding deserves magical décor. From elegant stage setups to floral centerpieces, ceiling drapes, lighting, welcome signs, and couple's table styling, our wedding decoration services turn venues into breathtaking experiences. Whether intimate or grand, we tailor your big day to your vision — beautifully and professionally.</p>
+      <div class="price-tag">Price Range: ₦800,000 – ₦2,500,000</div>
+    </div>
+
+    <div class="service-detail-card">
+      <h3>🥂 Bridal Shower</h3>
+      <p>Treat the bride-to-be to a stunning bridal shower filled with charm and elegance. We offer personalized decor themes with balloon arches, floral walls, lounge areas, brunch setups, and pamper stations. Whether it's boho, glam, garden, or spa-inspired, we create a day she and her girls will cherish forever.</p>
+      <div class="price-tag">Price Range: ₦250,000 – ₦800,000</div>
+    </div>
+
+    <div class="service-detail-card">
+      <h3>💼 Corporate Events</h3>
+      <p>Impress clients and elevate your brand with stylish, professional corporate event decoration. From product launches and award nights to seminars and conferences, we design high-impact visual setups that reflect your brand's identity. Our team handles logistics, design, and decor so you can focus on your message.</p>
+      <div class="price-tag">Price Range: ₦1,500,000 – ₦5,000,000</div>
+    </div>
+
+    <!-- LOCATIONS -->
+    <div class="locations-section">
+      <h2>📍 Locations We Serve</h2>
+      <p><strong>Lagos:</strong> Mainland &amp; Island</p>
+      <p><strong>Abuja:</strong> Citywide events with premium packages</p>
+      <p><strong>Port Harcourt:</strong> Full service event styling with logistics support</p>
+    </div>
+
+    <!-- CTA -->
+    <div class="cta-banner">
+      <p>Not sure what package fits your budget?</p>
+      <a href="contact.html" class="btn">Let's Plan Your Event</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">Royal Dainties Decorations</div>
+        <p>Creating unforgettable moments with elegance, passion, and creativity.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About Us</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <p>Email: info@royaldainties.com</p>
+        <p>Phone: +234 707 526 5413</p>
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook">📘</a>
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="https://wa.me/+2347075265413" aria-label="WhatsApp">💬</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Royal Dainties Decorations. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/2348179653965" class="whatsapp-float" aria-label="Chat on WhatsApp" target="_blank">💬</a>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => navLinks.classList.toggle('open'));
+  </script>
+</body>
+  </html>
+
